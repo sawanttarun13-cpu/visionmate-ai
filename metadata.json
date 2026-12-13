@@ -1,0 +1,6 @@
+{
+  "name": "VisionMate AI",
+  "description": "See the world. Hear what matters. An accessible, multimodal AI visual assistant designed for blind and low-vision users.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
